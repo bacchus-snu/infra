@@ -15,8 +15,7 @@ locals {
     ford           = "147.46.91.242"
 
     # legacy cluster
-    # glennfidich = "147.46.242.227"
-    sp          = "147.46.242.227"
+    glennfidich = "147.46.242.227"
     jackdaniels = "147.46.242.203"
     rum         = "147.46.242.138"
 
